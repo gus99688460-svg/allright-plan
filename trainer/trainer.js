@@ -39,7 +39,7 @@ function modal(build) {
 // ───────── 트레이너 선택 (주소에 ?t= 가 없거나 잘못됨) ─────────
 function showTrainerList() {
   app.replaceChildren(h('div', { class: 'login' }, h('div', { class: 'login-card' },
-    h('div', { class: 'logo', text: 'ALL RIGHT GYM' }),
+    h('div', { class: 'logo' }, h('img', { class: 'logo-mark', src: '../shared/logo-mark.svg', alt: '' }), h('img', { class: 'logo-word', src: '../shared/logo-word.svg', alt: 'ALLRIGHTGYM' })),
     h('h1', { text: '월 매출계획서' }),
     h('div', { class: 'monthsub', text: CENTER_NAME }),
     params.get('t') ? h('div', { class: 'pin-msg', style: 'margin-top:10px', text: '주소의 트레이너 이름을 찾을 수 없습니다. 아래에서 고르세요.' }) : null,
@@ -88,7 +88,7 @@ function showPin() {
   };
   document.addEventListener('keydown', onKey);
   app.replaceChildren(h('div', { class: 'login' }, h('div', { class: 'login-card' },
-    h('div', { class: 'logo', text: 'ALL RIGHT GYM' }),
+    h('div', { class: 'logo' }, h('img', { class: 'logo-mark', src: '../shared/logo-mark.svg', alt: '' }), h('img', { class: 'logo-word', src: '../shared/logo-word.svg', alt: 'ALLRIGHTGYM' })),
     h('h1', { text: '월 매출계획서' }),
     h('div', { class: 'monthsub', text: CENTER_NAME }),
     h('div', { class: 'who' }, h('b', { text: trainer.name }), ' 트레이너님'),
@@ -245,7 +245,7 @@ function buildShell() {
 
   const topIn = h('div', { class: 'topbar-in' },
     h('div', { class: 'topbar-row' },
-      h('div', { class: 'brand' }, h('b', { text: 'ALL RIGHT' }), h('span', { text: `${trainer.name} 트레이너 · 월 매출계획서` })),
+      h('div', { class: 'brand' }, h('img', { class: 'logo-word', src: '../shared/logo-word.svg', alt: 'ALLRIGHTGYM' }), h('span', { text: `${trainer.name} 트레이너 · 월 매출계획서` })),
       h('div', { class: 'spacer' }), stEl, submitBtn, menuBtn),
     tabsEl);
   thisMonthBtn.addEventListener('click', () => loadMonth(todayStr().slice(0, 7)));

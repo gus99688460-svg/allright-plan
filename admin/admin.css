@@ -38,7 +38,10 @@ button { font: inherit; }
 .brand { display: flex; flex-direction: column; line-height: 1.2; }
 .brand b { color: var(--gold); letter-spacing: .12em; font-size: 14px; }
 .brand span { color: var(--muted); font-size: 12px; }
-.brand.big b { font-size: 18px; } .brand.big { margin-bottom: 18px; }
+.brand .logo-word { height: 14px; width: auto; display: block; margin-bottom: 5px; align-self: flex-start; }
+.brand.big { margin-bottom: 18px; align-items: center; }
+.brand.big .logo-mark { height: 64px; margin-bottom: 14px; }
+.brand.big .logo-word { height: 20px; align-self: center; margin-bottom: 8px; }
 .tabs { display: flex; gap: 4px; align-items: center; margin-left: auto; }
 .tabs a { color: var(--text2); text-decoration: none; padding: 7px 12px; border-radius: 8px; font-size: 14px; }
 .tabs a.on { background: var(--gold-bg); color: var(--gold-strong); font-weight: 700; }

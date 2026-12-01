@@ -91,7 +91,7 @@ function shell(inner) {
   return `
   ${DB.configured ? '' : '<div class="demo">데모 모드 — Firebase 설정 전이라 이 브라우저에 저장된 샘플 데이터만 보입니다.</div>'}
   <header class="top">
-    <div class="brand"><b>ALL RIGHT GYM</b><span>${esc(CENTER_NAME)} · 매출계획서 관리자</span></div>
+    <div class="brand"><img class="logo-word" src="../shared/logo-word.svg" alt="ALLRIGHTGYM"><span>${esc(CENTER_NAME)} · 매출계획서 관리자</span></div>
     <nav class="tabs">
       <a href="#/${S.month}" class="${S.view !== 'accounts' ? 'on' : ''}">대시보드</a>
       <a href="#/accounts" class="${S.view === 'accounts' ? 'on' : ''}">계정 관리</a>
@@ -395,7 +395,7 @@ async function copyText(text, el) {
 // ───────── 로그인 ─────────
 function renderLogin(msg = '') {
   $app.innerHTML = `${DB.configured ? '' : '<div class="demo">데모 모드 — Firebase 설정 전입니다. 아무 비밀번호나 입력하면 들어가집니다.</div>'}
-  <div class="login"><form id="loginf"><div class="brand big"><b>ALL RIGHT GYM</b><span>${esc(CENTER_NAME)}</span></div>
+  <div class="login"><form id="loginf"><div class="brand big"><img class="logo-mark" src="../shared/logo-mark.svg" alt=""><img class="logo-word" src="../shared/logo-word.svg" alt="ALLRIGHTGYM"><span>${esc(CENTER_NAME)}</span></div>
     <h1>매출계획서 관리자</h1>
     <label>관리자 비밀번호<input type="password" name="pw" autocomplete="current-password" ${DB.configured ? 'required' : ''} autofocus></label>
     <button class="btn gold wide">로그인</button><p class="msg bad" aria-live="polite">${esc(msg)}</p></form></div>`;

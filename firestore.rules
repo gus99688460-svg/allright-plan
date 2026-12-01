@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function me() { return request.auth.token.email.split('@')[0]; }
+    function isAdmin() { return request.auth != null && me() == 'admin'; }
+
+    // 계획서: 문서 ID = {trainerId}_{YYYY-MM}
+    // 트레이너는 자기 것만 읽고 쓰기, 관리자는 전부 읽기(쓰기는 불가 — 트레이너 원본 보호)
+    match /plans/{planId} {
+      allow read: if isAdmin()
+        || (request.auth != null && resource == null)
+        || (request.auth != null && resource.data.trainerId == me());
+      allow create, update: if request.auth != null
+        && request.resource.data.trainerId == me()
+        && planId == me() + '_' + request.resource.data.month;
+      allow delete: if false;
+    }
+  }
+}

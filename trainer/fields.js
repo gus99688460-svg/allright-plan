@@ -1,7 +1,7 @@
 // 입력칸 위젯 + 부분 갱신(바인더) 시스템
 // 원칙: 화면의 자동계산 값은 전부 compute() 결과(S.res)에서만 읽는다. UI 에서 합계·나눗셈 계산 금지.
-import { fmt, fmtMan } from '../shared/calc.js';
-import { S } from './state.js';
+import { fmt, fmtMan } from '../shared/calc.js?v=20261201b';
+import { S } from './state.js?v=20261201b';
 
 // ───────── DOM 도우미 ─────────
 export function h(tag, attrs, ...kids) {

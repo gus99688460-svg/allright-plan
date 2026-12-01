@@ -1,7 +1,7 @@
 // 트레이너 상세 리포트 (읽기 전용). 숫자는 전부 compute() 결과 또는 입력값을 그대로 표시.
-import { TABLES, FORMS, TAB_ORDER } from '../shared/schema.js';
-import { fmt } from '../shared/calc.js';
-import { esc, isNum, F, MAN, DASH, rateTone } from './util.js';
+import { TABLES, FORMS, TAB_ORDER } from '../shared/schema.js?v=20261201b';
+import { fmt } from '../shared/calc.js?v=20261201b';
+import { esc, isNum, F, MAN, DASH, rateTone } from './util.js?v=20261201b';
 
 const filled = (v) => v !== null && v !== undefined && String(v).trim() !== '';
 

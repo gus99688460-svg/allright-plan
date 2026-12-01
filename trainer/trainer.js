@@ -1,11 +1,11 @@
 // 트레이너 입력 사이트 — 로그인 · 월 선택 · 탭 · 자동저장 · 제출
-import * as db from '../shared/db.js';
-import { TRAINERS, CENTER_NAME } from '../shared/config.js';
-import { compute, todayStr, addMonths } from '../shared/calc.js';
-import { TAB_ORDER, TABLES, SUBMIT_CHECKLIST, emptyPlan } from '../shared/schema.js';
-import { S } from './state.js';
-import { h, bind, refreshBinders } from './fields.js';
-import { renderTab } from './tabs.js';
+import * as db from '../shared/db.js?v=20261201b';
+import { TRAINERS, CENTER_NAME } from '../shared/config.js?v=20261201b';
+import { compute, todayStr, addMonths } from '../shared/calc.js?v=20261201b';
+import { TAB_ORDER, TABLES, SUBMIT_CHECKLIST, emptyPlan } from '../shared/schema.js?v=20261201b';
+import { S } from './state.js?v=20261201b';
+import { h, bind, refreshBinders } from './fields.js?v=20261201b';
+import { renderTab } from './tabs.js?v=20261201b';
 
 const app = document.getElementById('app');
 const params = new URLSearchParams(location.search);

@@ -1,10 +1,10 @@
 // 탭(엑셀 시트) 본문 렌더러. 탭 전환·행 추가/삭제/이동 때만 DOM 을 새로 만든다.
 // 자동계산 값은 전부 bind(...) 로 S.res(compute 결과)에서 읽어 부분 갱신.
-import { TABLES, FORMS, OPT, SUBMIT_CHECKLIST } from '../shared/schema.js';
-import { fmt, fmtMan } from '../shared/calc.js';
-import { EXAMPLES } from '../shared/examples.js';
-import { S } from './state.js';
-import { h, bind, field, autoBox, show, manOf, checkState, esc, autosize } from './fields.js';
+import { TABLES, FORMS, OPT, SUBMIT_CHECKLIST } from '../shared/schema.js?v=20261201b';
+import { fmt, fmtMan } from '../shared/calc.js?v=20261201b';
+import { EXAMPLES } from '../shared/examples.js?v=20261201b';
+import { S } from './state.js?v=20261201b';
+import { h, bind, field, autoBox, show, manOf, checkState, esc, autosize } from './fields.js?v=20261201b';
 
 const expanded = new WeakSet();          // 펼친 회원 카드(행 객체 기준 — 순서를 바꿔도 유지)
 const filled = (v) => v !== null && v !== undefined && String(v).trim() !== '';

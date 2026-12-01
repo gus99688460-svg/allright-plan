@@ -1,13 +1,13 @@
 // 올라잇짐 매출계획서 — 관리자 사이트
-import { TRAINERS, CENTER_NAME, ADMIN_ID } from '../shared/config.js';
-import * as DB from '../shared/db.js';
-import { compute, fmt, addMonths, todayStr } from '../shared/calc.js';
-import { TAB_ORDER } from '../shared/schema.js';
-import { centerSummary } from './center.js';
-import { renderDetail, bindRowToggle, kpi } from './detail.js';
-import { chartSales, chartTargets, chartTrend, legend } from './charts.js';
-import { downloadPlanXlsx, loadExcelJS, saveBlob, XLSX_MIME } from '../shared/excel.js';
-import { esc, isNum, F, W, MAN, DASH, rateTone, toMs, fmtTime, statusOf, monthNum, debounceRaf } from './util.js';
+import { TRAINERS, CENTER_NAME, ADMIN_ID } from '../shared/config.js?v=20261201b';
+import * as DB from '../shared/db.js?v=20261201b';
+import { compute, fmt, addMonths, todayStr } from '../shared/calc.js?v=20261201b';
+import { TAB_ORDER } from '../shared/schema.js?v=20261201b';
+import { centerSummary } from './center.js?v=20261201b';
+import { renderDetail, bindRowToggle, kpi } from './detail.js?v=20261201b';
+import { chartSales, chartTargets, chartTrend, legend } from './charts.js?v=20261201b';
+import { downloadPlanXlsx, loadExcelJS, saveBlob, XLSX_MIME } from '../shared/excel.js?v=20261201b';
+import { esc, isNum, F, W, MAN, DASH, rateTone, toMs, fmtTime, statusOf, monthNum, debounceRaf } from './util.js?v=20261201b';
 
 const $app = document.getElementById('app');
 const TAB_LABEL = Object.fromEntries(TAB_ORDER.map((t) => [t.id, t.label]));

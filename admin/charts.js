@@ -1,7 +1,7 @@
 // 가벼운 SVG 차트 (외부 라이브러리 없음). 표시 숫자는 전부 엔진/센터 결과를 fmt 로만 찍는다.
 // 막대 길이(픽셀) 환산만 여기서 한다.
-import { fmt } from '../shared/calc.js';
-import { esc, isNum, MAN, F } from './util.js';
+import { fmt } from '../shared/calc.js?v=20261201b';
+import { esc, isNum, MAN, F } from './util.js?v=20261201b';
 
 export const SERIES = {
   new: { label: '신규', color: 'var(--c-new)' },

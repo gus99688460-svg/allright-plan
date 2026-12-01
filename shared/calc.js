@@ -10,7 +10,7 @@
 // 결과 값 표기: 숫자 | 문자열 | '' (엑셀의 빈 결과)
 // compute() 가 돌려주는 cells 맵은 '시트명!셀주소' → 값. 엑셀 계산값과 칸 단위로 대조할 때 쓴다.
 
-import { TABLES, FORMS } from './schema.js';
+import { TABLES, FORMS } from './schema.js?v=20261201b';
 
 // ───────── 기본 도우미 ─────────
 export const isBlank = (v) => v === null || v === undefined || v === '';

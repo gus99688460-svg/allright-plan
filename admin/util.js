@@ -1,5 +1,5 @@
 // 관리자 화면 공용 도우미 (표시 전용 — 계산 없음)
-import { fmt, fmtMan } from '../shared/calc.js';
+import { fmt, fmtMan } from '../shared/calc.js?v=20261201b';
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);

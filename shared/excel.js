@@ -3,8 +3,8 @@
 //                    → 엑셀에서 열면 원본 수식이 그대로 다시 계산된다.
 //   workbookToPlan : 트레이너가 이미 써 둔 엑셀에서 입력 칸만 읽어 plan 을 만든다 (수식 셀 무시)
 // ExcelJS 는 인자로 받는다 (브라우저: CDN 전역 window.ExcelJS / node: import('exceljs'))
-import { TABLES, FORMS, emptyPlan } from './schema.js';
-import { addMonths, isBlank } from './calc.js';
+import { TABLES, FORMS, emptyPlan } from './schema.js?v=20261201b';
+import { addMonths, isBlank } from './calc.js?v=20261201b';
 
 export const EXCELJS_CDN = 'https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js';
 const NUM_TYPES = new Set(['money', 'int', 'dec']);

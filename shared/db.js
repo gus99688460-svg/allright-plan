@@ -9,8 +9,8 @@ import {
   initializeFirestore, persistentLocalCache, doc, getDoc, setDoc, onSnapshot,
   collection, query, where, getDocs, serverTimestamp,
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
-import { firebaseConfig, emailOf, pinToPassword, ADMIN_ID } from './config.js';
-import { addMonths } from './calc.js';
+import { firebaseConfig, emailOf, pinToPassword, ADMIN_ID } from './config.js?v=20261201b';
+import { addMonths } from './calc.js?v=20261201b';
 
 export const configured = !String(firebaseConfig.apiKey).includes('PASTE');
 

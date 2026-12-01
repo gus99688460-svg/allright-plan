@@ -1,11 +1,11 @@
 // ★ 설정 파일 — Firebase 프로젝트를 만든 뒤 아래 firebaseConfig 를 붙여넣으세요 (_설정_안내.md 참고)
 export const firebaseConfig = {
-  apiKey: 'PASTE_HERE',
-  authDomain: 'PASTE_HERE',
-  projectId: 'PASTE_HERE',
-  storageBucket: 'PASTE_HERE',
-  messagingSenderId: 'PASTE_HERE',
-  appId: 'PASTE_HERE',
+  apiKey: 'AIzaSyDJq-1oLgKsHkdvWDSHUDTiDwIB2nUD27k',
+  authDomain: 'allright-plan.firebaseapp.com',
+  projectId: 'allright-plan',
+  storageBucket: 'allright-plan.firebasestorage.app',
+  messagingSenderId: '761836230137',
+  appId: '1:761836230137:web:92e23028558a0e651bd928',
 };
 
 export const CENTER_NAME = '올라잇짐 수원 망포점';
